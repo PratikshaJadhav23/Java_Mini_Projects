@@ -37,7 +37,6 @@ float div(int a, int b) {
 		System.out.println(" Multiplication             :"+sc1.mult(a, b));
 		System.out.println(" Division                   :"+sc1.div(a, b));
 		System.out.println("-----------------------------------------------------");
-
-	}
+sc.close();	}
 
 }

@@ -31,6 +31,7 @@ public class BankInterestCalculator {
 			}
 		}
 		while(ch >= 3);
+		sc.close();
 	}
 
 }

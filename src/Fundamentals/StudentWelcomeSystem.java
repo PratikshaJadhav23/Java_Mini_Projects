@@ -21,7 +21,7 @@ public class StudentWelcomeSystem {
         System.out.println("Student Age is :"+age);
         System.out.println(name + "'s College Name is :"+collegeName);
 		
-sc.close();
+sc.close(); 
 	}
 
 }
