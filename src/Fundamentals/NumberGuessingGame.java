@@ -17,6 +17,7 @@ public class NumberGuessingGame {
 				break;
 			}else if(num > a) {
 				System.out.println("too high");
+				
 			}else if(num < a) {
 				System.out.println("Too low");
 			}else {
